@@ -1,0 +1,78 @@
+# ============================================================================
+# .gitignore - Plataforma de Dados
+# ============================================================================
+
+# Variáveis de ambiente (contém senhas!)
+.env
+.env.local
+.env.*.local
+userlist.txt
+pgbouncer.ini
+pgbouncer.hba
+minio_init.sh
+postgresql.conf    
+
+# Logs
+logs/
+*.log
+
+# Arquivos de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Venv
+venv/
+env/
+ENV/
+
+# Dados temporários
+tmp/
+temp/
+*.tmp
+pt/
+
+# Artefatos de build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker volumes (não comitar dados locais)
+postgres_data/
+minio_data/
+airflow_logs/
+airflow_plugins/
+airflow_postgres_data/
+dremio_data/
+
+# Backup e restore
+*.sql
+*.sql.gz
+backups/
+
+# Parquet files (dados brutos extraídos)
+*.parquet
+*.parquet.gz
+
+# Certificados e chaves (se gerados localmente)
+*.pem
+*.key
+*.crt
+
+# Node modules (se usar ferramentas JS)
+node_modules/
+package-lock.json
+
+# OS specific
+.DS_Store
+Thumbs.db

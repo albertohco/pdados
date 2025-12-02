@@ -1,0 +1,35 @@
+# ============================================================================
+# requirements-airflow.txt
+# ============================================================================
+# Dependências Python adicionais para Airflow
+# Instale com: docker-compose exec airflow-webserver pip install -r requirements-airflow.txt
+
+# Data Processing
+pandas==2.1.3
+pyarrow==14.0.0
+numpy==1.24.3
+
+# AWS / S3 (MinIO)
+boto3==1.34.0
+botocore==1.33.0
+
+# Database drivers
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# Airflow Providers
+apache-airflow-providers-postgres==5.8.0
+apache-airflow-providers-amazon==8.10.0
+
+# Logging & Monitoring
+python-logging-loki==0.3.2
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# Segurança
+cryptography==41.0.7
+
+# API clients
+requests==2.31.0
